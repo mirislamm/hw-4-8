@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Беспроводные наушники Pro",
+      "price": 12990,
+      "image": "https://login.kg/img/w480/catalog/new/Aksessuary/Apple/Naushniki/AirPods%20Pro%202/1.jpg.webp"
+    },
+    {
+      "id": 2,
+      "title": "Умные часы Series X",
+      "price": 24500,
+      "image": "https://www.gadget.kg/upload/catalog/61/item_6022/a0a7d21abbf55d4d8f5800823213da6a.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Механическая клавиатура RGB",
+      "price": 8900,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLvcIow8jLzg882ma0euYBt4xSo-H1k3rVdUZlreKLsw&s"
+    },
+    {
+      "id": 4,
+      "title": "Портативная колонка JBL",
+      "price": 5400,
+      "image": "https://www.gadget.kg/upload/catalog/87/item_8602/9ea20ea95d038cd814853e72f32d2ae4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Игровая мышь SuperLight",
+      "price": 21999,
+      "image": "https://gamestore.kg/wp-content/uploads/pro-wire-s.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Рюкзак для ноутбука 16\"",
+      "price": 3800,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpjsbHPYaqAEwYhDnNrwBgvZQ6Z7KfRfX4xIo8CvRCcfWagtFGLoZKkmeM&s=10"
+    }
+  ]
+}
